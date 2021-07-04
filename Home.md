@@ -6,5 +6,5 @@
     - page 11: device overview.
     - page 15: device features.
     - page 18: pin out Description
-    - 
+    - page 42: SFRs
     - 
