@@ -3,6 +3,8 @@
 
 ### Installation:
 - [Dev Tool Selector](https://www.microchip.com/wwwproducts/DevTool)
+- [mplab-code-configurator](https://www.microchip.com/en-us/development-tools-tools-and-software/embedded-software-center/mplab-code-configurator)
+- [mplab-harmony](https://www.microchip.com/en-us/development-tools-tools-and-software/embedded-software-center/mplab-harmony-v3)
 
 ### Documentation:
 - [PIC24FV16KM204 FAMILY DATASHEET](https://github.com/alex-aleyan/DM240013/blob/main/docs/datasheets/PIC24FV16KM204-Family-Data-Sheet-DS30003030C.pdf)
