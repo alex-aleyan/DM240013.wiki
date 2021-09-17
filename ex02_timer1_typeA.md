@@ -9,6 +9,13 @@
     -  Selectable Prescaler Settings.
     -  Timer Operation During CPU Idle and Sleep modes.
     - Interrupt on 16-Bit Period Register Match or Falling Edge of External Gate Signal.
+- To configure Timer1 for operation:
+    1. Set the **T1CONbits.TON** bit (= 1).
+    1. Select the timer prescaler ratio using the **T1CONbits.TCKPS[1:0]** bits.
+    1. Set the Clock and Gating modes using the **T1CONbits.TCS** and **T1CONbits.TGATE** bits.
+    1. Set or clear the **T1CONbits.TSYNC** bit to configure synchronous or asynchronous operation.
+    1. Load the timer period value into the **PR1** register.
+    1. If interrupts are required, set the Timer1 Interrupt Enable bit, **T1IE**. Use the Timer1 Interrupt Priority bits, **T1IP[2:0]**, to set the interrupt priority.
 - Page 11 from 3[9704a.pdf](https://github.com/alex-aleyan/DM240013/blob/main/docs/datasheets/39704a.pdf)
     ```c++
     
