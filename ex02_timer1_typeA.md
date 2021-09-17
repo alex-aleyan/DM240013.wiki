@@ -1,5 +1,14 @@
 ### Timer1
-
+- Timer1 is free-running, interval timer/counter. 
+- Timer1 can operate in three modes:
+    - 16-Bit Timer.
+    - 16-Bit Synchronous Counter (timer is driven by internal oscillator).
+    - 16-Bit Asynchronous Counter (timer is driven by external oscillator).
+- Timer1 supports these features:
+    -  Timer Gate Operation (timer counts up as long as HIGH signal is present on a pin)
+    -  Selectable Prescaler Settings.
+    -  Timer Operation During CPU Idle and Sleep modes.
+    - Interrupt on 16-Bit Period Register Match or Falling Edge of External Gate Signal.
 - Page 11 from 3[9704a.pdf](https://github.com/alex-aleyan/DM240013/blob/main/docs/datasheets/39704a.pdf)
     ```c++
     /* The following code example will enable Timer1 interrupts, load the Timer1
