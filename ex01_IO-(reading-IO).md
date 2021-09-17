@@ -4,11 +4,12 @@
 
     <img src="https://github.com/alex-aleyan/DM240013/blob/main/docs/wiki/io_ports/port_structure.PNG" width="800">
 
-    - **ANS**
     - **TRIS** - Data Direction register.
         - Determines whether the pin is an input (1) or an output (0). 
-inputs after a Reset.  
-Any bit and its associated data and control
+        - inputs after a Reset.  
+    - **ANS** - Analog Select register:
+        - Used in conjunction with the **TRIS** register - controls the operation of the **A/D** (Analog/Digital) port pins. 
+        - The port pins that are desired as **analog inputs** must have their corresponding **TRIS** bit set (1; input).
     - **LAT** 
         - Reads from the Data **Latch** register (**LATx**), read the **latch**. 
         - Writes to the **latch**, write the **latch**.
