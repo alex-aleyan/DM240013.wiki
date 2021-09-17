@@ -15,6 +15,8 @@ Any bit and its associated data and control
     - **PORT**
         - Reads from the **port** (**PORTx**), read the **port** pins;
         - Writes to the **port** pins, write the **latch**.
+    - **ODCx** - Open-Drain Control register (associated with each port):
+        - Setting any of the bits configures the corresponding pin to act as an open-drain output (1).
 - Register Map ([see page 55](https://github.com/alex-aleyan/DM240013/blob/main/docs/PIC24FV16KM204-Family-Data-Sheet-DS30003030C.pdf)):
 
     <img src="https://github.com/alex-aleyan/DM240013/blob/main/docs/wiki/io_ports/port_reg_map.PNG" width="1000">
