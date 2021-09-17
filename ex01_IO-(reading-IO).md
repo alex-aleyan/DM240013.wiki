@@ -10,7 +10,7 @@
     - **PORT**
 - Register Map ([see page 55](https://github.com/alex-aleyan/DM240013/blob/main/docs/PIC24FV16KM204-Family-Data-Sheet-DS30003030C.pdf)):
 
-    <"https://github.com/alex-aleyan/DM240013/blob/main/docs/wiki/io_ports/port_reg_map.PNG" width="1000">
+    <img src="https://github.com/alex-aleyan/DM240013/blob/main/docs/wiki/io_ports/port_reg_map.PNG" width="1000">
 
 ### Project:
 - [Source Code](https://github.com/alex-aleyan/DM240013/tree/main/proj/ex00_oscillators/hello_world.X)
