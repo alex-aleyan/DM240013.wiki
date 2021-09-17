@@ -1,4 +1,8 @@
 ### Timer1
+
+  <img src="https://github.com/alex-aleyan/DM240013/blob/main/docs/wiki/timer1/timer1_diag_00.PNG" width="800">
+
+
 - Timer1 is free-running, interval timer/counter. 
 - Timer1 can operate in three modes:
     - 16-Bit Timer.
