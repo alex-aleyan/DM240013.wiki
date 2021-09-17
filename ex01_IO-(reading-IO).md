@@ -8,7 +8,7 @@
     - **TRIS**
     - **LAT** 
     - **PORT**
-- Register Map:
+- Register Map ([see page 55](https://github.com/alex-aleyan/DM240013/blob/main/docs/PIC24FV16KM204-Family-Data-Sheet-DS30003030C.pdf)):
 
     <img src="https://github.com/alex-aleyan/DM240013/blob/main/docs/wiki/oscillator/FSRs.PNG" width="1000">
 
