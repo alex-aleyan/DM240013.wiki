@@ -12,8 +12,8 @@
 
     <img src="https://github.com/alex-aleyan/DM240013/blob/main/docs/wiki/io_ports/port_reg_map.PNG" width="1000">
 
-### Project:
-- [Source Code](https://github.com/alex-aleyan/DM240013/tree/main/proj/ex00_oscillators/hello_world.X)
+#### Project:
+- [Source Code](https://github.com/alex-aleyan/DM240013/tree/main/proj/ex01_digital_io/ex01_digital_io.X)
 
 
 
