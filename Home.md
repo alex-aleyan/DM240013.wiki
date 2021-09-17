@@ -9,9 +9,9 @@
     - PIC24FV32KA302
     - PIC24FV16KA302 
 
-    <img src="https://github.com/alex-aleyan/DM240013/blob/main/docs/wiki/device/board_00.PNG" width="600">
-
     <img src="https://github.com/alex-aleyan/DM240013/blob/main/docs/wiki/device/chip_01.PNG" width="600">
+
+    <img src="https://github.com/alex-aleyan/DM240013/blob/main/docs/wiki/device/board_00.PNG" width="800">
 
     <img src="https://github.com/alex-aleyan/DM240013/blob/main/docs/wiki/device/chip_02.PNG" width="600">
 
