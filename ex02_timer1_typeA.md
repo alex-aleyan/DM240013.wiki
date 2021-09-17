@@ -2,8 +2,8 @@
 - Timer1 is free-running, interval timer/counter. 
 - Timer1 can operate in three modes:
     - 16-Bit Timer.
-    - 16-Bit Synchronous Counter (timer is driven by internal oscillator).
-    - 16-Bit Asynchronous Counter (timer is driven by external oscillator).
+    - 16-Bit Synchronous Counter (external clock source for the timer **IS** synchronized with the system clock).
+    - 16-Bit Asynchronous Counter (external clock source for the timer **IS NOT** synchronized with the system clock).
 - Timer1 supports these features:
     -  Timer Gate Operation (timer counts up as long as HIGH signal is present on a pin)
     -  Selectable Prescaler Settings.
