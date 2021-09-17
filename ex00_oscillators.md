@@ -1,5 +1,6 @@
 
 #### References:
+- [PIC24FV16KM204 Datasheet see Sections 9.0 & 11.0](https://github.com/alex-aleyan/DM240013/blob/main/docs/PIC24FV16KM204-Family-Data-Sheet-DS30003030C.pdf)
 <img src="https://github.com/alex-aleyan/DM240013/blob/main/docs/wiki/oscillator/clock_diagram.PNG" width="600">
 
 - **CLKDIV[10-8]** reg or CLKDIV.RCDIV[2-0] bitfield controls postscaler for the **8 MHz** or **500 KHz oscillator**.
