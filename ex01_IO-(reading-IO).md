@@ -5,9 +5,16 @@
     <img src="https://github.com/alex-aleyan/DM240013/blob/main/docs/wiki/io_ports/port_structure.PNG" width="800">
 
     - **ANS**
-    - **TRIS**
+    - **TRIS** - Data Direction register.
+        - Determines whether the pin is an input (1) or an output (0). 
+inputs after a Reset.  
+Any bit and its associated data and control
     - **LAT** 
+        - Reads from the Data **Latch** register (**LATx**), read the **latch**. 
+        - Writes to the **latch**, write the **latch**.
     - **PORT**
+        - Reads from the **port** (**PORTx**), read the **port** pins;
+        - Writes to the **port** pins, write the **latch**.
 - Register Map ([see page 55](https://github.com/alex-aleyan/DM240013/blob/main/docs/PIC24FV16KM204-Family-Data-Sheet-DS30003030C.pdf)):
 
     <img src="https://github.com/alex-aleyan/DM240013/blob/main/docs/wiki/io_ports/port_reg_map.PNG" width="1000">
