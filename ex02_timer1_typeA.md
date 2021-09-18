@@ -20,7 +20,7 @@
     - **IEC0** - Interrupt Enable (1 bit).
     - **IPC0** - Interrupt Priority (3 bits).
     - **IFS0** - Interrupt Flag (1 bit).
-- To configure Timer1 for operation:
+- FIXME (rewrite based on main.c) To configure Timer1 for operation:
     1. Select the timer prescaler ratio using the **T1CONbits.TCKPS[1:0]** bits.
     1. Set the Clock and Gating modes using the **T1CONbits.TCS** and **T1CONbits.TGATE** bits.
     1. Set or clear the **T1CONbits.TSYNC** bit to configure synchronous or asynchronous operation.
@@ -31,7 +31,7 @@
         1. Clear the interrupt flag, **IFS0bits.T1IF** 
         1. Set the interrupt priority, **IPC0bits.T1IP[2:0]**.
         1. Set the Timer1 Interrupt Enable bit, **IEC0bits.T1IE**.
-- Page 11 from 3[9704a.pdf](https://github.com/alex-aleyan/DM240013/blob/main/docs/datasheets/39704a.pdf)
+- FIXME (rewrite based on main.c) Page 11 from 3[9704a.pdf](https://github.com/alex-aleyan/DM240013/blob/main/docs/datasheets/39704a.pdf)
     ```c++
     
     /* The following code example will enable Timer1 interrupts, load the Timer1
