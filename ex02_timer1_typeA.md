@@ -57,3 +57,5 @@
         IFS0bits.T1IF = 0; //Reset Timer1 interrupt flag and Return from ISR
     }
     ```
+### Project:
+- [Source Code](https://github.com/alex-aleyan/DM240013/tree/main/proj/ex02_timer1/ex02_timer1.X)
