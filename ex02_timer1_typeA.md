@@ -1,4 +1,6 @@
-### Timer1
+### References:
+- [Timer Datasheet](https://github.com/alex-aleyan/DM240013/blob/main/docs/datasheets/39704a.pdf)
+### Overview:
 
   <img src="https://github.com/alex-aleyan/DM240013/blob/main/docs/wiki/timer1/timer1_diag_00.PNG" width="800">
 
