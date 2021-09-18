@@ -14,12 +14,12 @@
     -  Timer Operation During CPU Idle and Sleep modes.
     - Interrupt on 16-Bit Period Register Match or Falling Edge of External Gate Signal.
 - Registers of interest:
-    - T1CON - Timer Configuration.
-    - PR1 - Timer Period.
-    - TMR1 - Current Timer Value.
-    - IEC0 - Interrupt Enable (1 bit).
-    - IPC0 - Interrupt Priority (3 bits).
-    - IFS0 - Interrupt Flag (1 bit).
+    - **T1CON** - Timer Configuration.
+    - **PR1** - Timer Period.
+    - **TMR1** - Current Timer Value.
+    - **IEC0** - Interrupt Enable (1 bit).
+    - **IPC0** - Interrupt Priority (3 bits).
+    - **IFS0** - Interrupt Flag (1 bit).
 - To configure Timer1 for operation:
     1. Select the timer prescaler ratio using the **T1CONbits.TCKPS[1:0]** bits.
     1. Set the Clock and Gating modes using the **T1CONbits.TCS** and **T1CONbits.TGATE** bits.
