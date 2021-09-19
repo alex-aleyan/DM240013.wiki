@@ -9,7 +9,8 @@ of three major modes:
     - Output Compare/PWM.
 - **Single output modules (SCCPs)** provide only **1 PWM output**. 
 - **Multiple output modules (MCCPs)** can provide up to **6 PWM outputs** and an extended range of power control features, depending on the pin count of the particular device.
-
+- **SCCP & MCCP modules** can be operated only in one of the three major modes at any time; the module must be reconfigured for the new mode.
+- 
 - **SFR**s:
 
   <img src="https://github.com/alex-aleyan/DM240013/blob/main/docs/wiki/mccp/mccp_sfr.PNG" width="1000">
