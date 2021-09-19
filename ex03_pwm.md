@@ -10,7 +10,21 @@
     - Output Compare/PWM.
 - **SCCP & MCCP modules** can be operated only in one of the three major modes at any time; the module must be reconfigured for the new mode.
 - **All three modes** share a **time base generator** and a **common timer register** pair (**CCPxTMRH/CCPxTMRHL**);
-
 - **SFR**s:
 
   <img src="https://github.com/alex-aleyan/DM240013/blob/main/docs/wiki/mccp/mccp_sfr.PNG" width="1000">
+
+    - Each module has a total of seven control and status registers:
+        - **CCPxCON1L** (Register 13-1)
+        - **CCPxCON1H** (Register 13-2)
+        - **CCPxCON2L** (Register 13-3)
+        - **CCPxCON2H** (Register 13-4)
+        - **CCPxCON3L** (Register 13-5)
+        - **CCPxCON3H** (Register 13-6)
+        - **CCPxSTATL** (Register 13-7)
+    - Each module also includes **8 buffer/counter registers** that serve as **Timer Value registers** or **data holding** buffers:
+        - **CCPxTMRH/CCPxTMRL** (Timer High/Low Counters)
+        - **CCPxPRH/CCPxPRL** (Timer Period High/Low)
+        - **CCPxRA** (Primary Output Compare Data Buffer)
+        - **CCPxRB** (Secondary Output Compare Data Buffer)
+        - **CCPxBUFH/CCPxBUFL** (Input Capture High/Low Buffers)
